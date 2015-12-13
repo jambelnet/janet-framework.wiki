@@ -72,7 +72,7 @@ You can of course go deeper by examine the jaNET Framework source code.
        + judo sms add [Api Id] [Username] [Password]
        + judo sms setup [Api Id] [Username] [Password]
        + judo sms set [Api Id] [Username] [Password]
-       + judo sms setings
+       + judo sms settings
 
    3.2 Send
        + judo sms send [Phone Number] [Message]
