@@ -84,10 +84,10 @@ You can of course go deeper by examine the jaNET Framework source code.
        + judo schedule new [Name] [{single day: e.g.Monday} {d/m/yyyy} {daily} {workdays} {weekend}] [hh:mm] [{Instruction Set} || {Verbal Notification}]
        + judo schedule set [Name] [{single day: e.g.Monday} {d/m/yyyy} {daily} {workdays} {weekend}] [hh:mm] [{Instruction Set} || {Verbal Notification}]
        + judo schedule setup [Name] [{single day: e.g.Monday} {d/m/yyyy} {daily} {workdays} {weekend}] [hh:mm] [{Instruction Set} || {Verbal Notification}]
-       + judo schedule add [Name] [{repeat} {timer} {interval}] [Interval in ms] [{Instruction Set} {Verbal Notification}]
-       + judo schedule new [Name] [{repeat} {timer} {interval}] [Interval in ms] [Instruction Set} {Verbal Notification}]
-       + judo schedule set [Name] [{repeat} {timer} {interval}] [Interval in ms] [Instruction Set} {Verbal Notification}]
-       + judo schedule setup [Name] [{repeat} {timer} {interval}] [Interval in ms] [Instruction Set} {Verbal Notification}]
+       + judo schedule add [Name] [{repeat} {timer} {interval}] [Interval in ms] [{Instruction Set} || {Verbal Notification}]
+       + judo schedule new [Name] [{repeat} {timer} {interval}] [Interval in ms] [{Instruction Set} || {Verbal Notification}]
+       + judo schedule set [Name] [{repeat} {timer} {interval}] [Interval in ms] [{Instruction Set} || {Verbal Notification}]
+       + judo schedule setup [Name] [{repeat} {timer} {interval}] [Interval in ms] [{Instruction Set} || {Verbal Notification}]
 
    4.2 Remove Schedule
        + judo schedule remove [Name]
