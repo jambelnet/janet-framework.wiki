@@ -52,21 +52,21 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %daypart% %partofday%
 
-%todayday%
-
 %todayconditions%
 
 %todaylow%
 
 %todayhigh%
 
-%tomorrowday%
+%currenttemperature% %currenttemp% %todaytemp% %todaytemperature%
 
-%tomorrowconditions%
+%currenthumidity%
 
-%tomorrowlow%
+%currentpressure%
 
-%tomorrowhigh%
+%currentcity%
+
+%weathericon%
 
 %whereami% %userstat% %userstatus%
 
