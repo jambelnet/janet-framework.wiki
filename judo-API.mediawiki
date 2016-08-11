@@ -1,5 +1,5 @@
-With the API you can create your own IoT platform like I did on Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and study index.html and jubito.core.js which is responsible to implement the functionality.
-You can of course go deeper by examine the jaNET Framework source code.
+With the API you can build your own IoT platform like Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and study index.html and jubito.core.js which provides a UI and implements the functionality.
+You can go deeper of course by examine the jaNET Framework source code.
 
 1. Instruction Sets & Events
 
@@ -229,41 +229,41 @@ You can of course go deeper by examine the jaNET Framework source code.
 
 7. Serial Port
 
-   7.1 Open
+   7.1 Open - Opens a new serial port connection
        + judo serial open [Port (optional)]
 
-   7.2 Close
+   7.2 Close - Closes the port connection
        + judo serial close
 
-   7.3 Send Command
+   7.3 Send Command - Write data to serial port
        + judo serial send [Command]
 
-   7.4 Setup
+   7.4 Setup - Setup a serial port
        + judo serial set [Port] [Baud]
        + judo serial setup [Port] [Baud]
 
-   7.5 Settings
+   7.5 Settings - Preview serial port settings
        + judo serial settings
 
-   7.6 Listen/Monitor
+   7.6 Listen/Monitor - Serial monitor
        + judo serial listen [Timeout in ms (optional)]
        + judo serial monitor [Timeout in ms (optional)]
 
 8. Web Services
 
-   8.1 Json Setup
+   8.1 Json Setup - Setup an endpoint and node [8.2]
        + judo json add [ID] [Endpoint] [Node]
        + judo json new [ID] [Endpoint] [Node]
        + judo json set [ID] [Endpoint] [Node]
        + judo json setup [ID] [Endpoint] [Node]
 
-   8.2 Json Response
+   8.2 Json Response - Return data of the first matching node
        + judo json get [Endpoint] [Node]
        + judo json response [Endpoint] [Node]
        + judo json consume [Endpoint] [Node]
        + judo json extract [Endpoint] [Node]
 
-   8.3 Xml Setup [ Simple ]
+   8.3 Xml Setup [ Simple ] - Setup an endpoint and node
        + judo xml add [ID] [Endpoint] [Node] [Attribute (optional)]
        + judo xml new [ID] [Endpoint] [Node] [Attribute (optional)]
        + judo xml set [ID] [Endpoint] [Node] [Attribute (optional)]
@@ -275,7 +275,7 @@ You can of course go deeper by examine the jaNET Framework source code.
        + judo xml set [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
        + judo xml setup [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
 
-   8.5 Xml Response [ Simple ]
+   8.5 Xml Response [ Simple ] - Return data of the first matching node
        + judo xml get [Endpoint] [Node] [Attribute (optional)]
        + judo xml response [Endpoint] [Node] [Attribute (optional)]
        + judo xml consume [Endpoint] [Node] [Attribute (optional)]
@@ -287,18 +287,18 @@ You can of course go deeper by examine the jaNET Framework source code.
        + judo xml consume [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
        + judo xml extract [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
 
-9. Http
+9. Http - Getting raw data from the web, html, xml, json
    9.1 Get
        + judo http get [Request-URI]
 
-10. Ping
+10. Ping - Test the reachability of a host
 
    10.1 Default Timeout [ 1000ms ]
        + judo ping [Host]
    10.2 Specific Timeout
        + judo ping [Host] [Timeout]
 
-11. Help
+11. Help - Preview help
 
    11.1 Preview All
        + judo help
