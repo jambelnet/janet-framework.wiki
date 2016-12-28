@@ -52,6 +52,10 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %daypart% %partofday%
 
+%todayday%
+
+%tomorrowday%
+
 %todayconditions%
 
 %todaylow%
