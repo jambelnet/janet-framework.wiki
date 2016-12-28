@@ -22,9 +22,9 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %user% %whoami%
 
-%usercheckin% %checkin% - Those functions throws _oncheckin_ event (see below picture)
+%usercheckin% %checkin% - Those functions raise oncheckin event (see below picture)
 
-%usercheckout% %checkout% - Those functions throws _oncheckout_ event (see below picture)
+%usercheckout% %checkout% - Those functions raise oncheckout event (see below picture)
 
 ![](http://www.jubito.org/images/checkinout-events.png)
 
