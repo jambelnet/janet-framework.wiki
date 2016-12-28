@@ -40,7 +40,9 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %calendardate%
 
-%day%
+%day% %todayday%
+
+%tomorrowday%
 
 %calendarday%
 
@@ -51,10 +53,6 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 %salute%
 
 %daypart% %partofday%
-
-%todayday%
-
-%tomorrowday%
 
 %todayconditions%
 
