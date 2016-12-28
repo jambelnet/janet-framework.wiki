@@ -16,7 +16,7 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %gmailcount% %gcount% - Returns the number of unread Gmail messages (max 20)
 
-%gmailreader% %gmailheaders% %greader% %gheaders% - Returns Gmail message, subject, from and date
+%gmailreader% %gmailheaders% %greader% %gheaders% - Returns Gmail number of messages, subject, from and date
 
 %pop3count% - Returns the number of unread POP3 messages
 
