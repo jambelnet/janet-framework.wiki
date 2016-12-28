@@ -12,7 +12,7 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 %mute% %unmute% - Disable speech synthesis
 
-%inet% %inetcon% - Check internet connection
+%inet% %inetcon% - Check internet connection (True/False)
 
 %gmailcount% %gcount% - Returns the number of unread Gmail messages (max 20)
 
