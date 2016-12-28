@@ -6,21 +6,21 @@ Until this section is completed, you can test function results by yourself.
 Those functions can be included within an Instruction Set, and be translated into values in real-time.
 Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.html
 
-%exit% %quit%
+%exit% %quit% - Terminate application
 
-%clear% %cls%
+%clear% %cls% - Clear console
 
-%mute% %unmute%
+%mute% %unmute% - Disable speech synthesis
 
-%inet% %inetcon%
+%inet% %inetcon% - Check internet connection
 
-%gmailcount% %gcount%
+%gmailcount% %gcount% - Returns the number of unread Gmail messages (max 20)
 
-%gmailreader% %gmailheaders% %greader% %gheaders%
+%gmailreader% %gmailheaders% %greader% %gheaders% - Returns Gmail message, subject, from and date
 
-%pop3count%
+%pop3count% - Returns the number of unread POP3 messages
 
-%user% %whoami%
+%user% %whoami% - Returns the logged user
 
 %usercheckin% %checkin% - Those functions raise oncheckin event (see below picture)
 
@@ -28,50 +28,48 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 
 ![](http://www.jubito.org/images/checkinout-events.png)
 
-%time%
+%time% - Returns time
 
-%time24%
+%time24% - Returns time in 24h format
 
-%hour%
+%hour% - Returns system hour (e.g. 17)
 
-%minute%
+%minute% - Returns system minute (e.g. 56)
 
-%date%
+%date% - Returns system date on specified culture
 
-%calendardate%
+%calendardate% - Returns system date on specified culture (e.g. dd/mm/yyyy)
 
-%day% %todayday%
+%day% %todayday% - Returns system day (e.g. Wednesday)
 
-%tomorrowday%
+%tomorrowday% - Returns the day after
 
-%calendarday%
+%calendarday% - Returns date in dd format
 
-%calendarmonth%
+%calendarmonth% - Returns month in mm format
 
-%calendaryear%
+%calendaryear% - Returns year in yyyy format
 
-%salute%
+%daypart% %partofday% %salute% - Returns the part of day (e.g. morning, afternoon)
 
-%daypart% %partofday%
+%todayconditions% - Returns the weather conditions (e.g. Rain)
 
-%todayconditions%
+%todaylow% - Returns the low temperature (if the weather API support it)
 
-%todaylow%
+%todayhigh% - Returns the high temperature (if the weather API support it)
 
-%todayhigh%
+%currenttemperature% %currenttemp% %todaytemp% %todaytemperature% - Returns current temperature
 
-%currenttemperature% %currenttemp% %todaytemp% %todaytemperature%
+%currenthumidity% - Returns current humidity
 
-%currenthumidity%
+%currentpressure% - Returns current pressure
 
-%currentpressure%
+%currentcity% - Returns current city
 
-%currentcity%
+%weathericon% - Returns the path of the weather icon (if the weather API support it)
 
-%weathericon%
+%whereami% %userstat% %userstatus% - Returns the status of the user (present/absent)
 
-%whereami% %userstat% %userstatus%
+%uptime% %updays% %uphours% %upminutes% %upseconds% - Returns system uptime
 
-%uptime% %updays% %uphours% %upminutes% %upseconds%
-
-%about% %copyright%
+%about% %copyright% - Returns about message
