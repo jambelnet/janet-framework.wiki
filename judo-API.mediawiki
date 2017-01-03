@@ -288,23 +288,32 @@ You can go deeper of course by examine the jaNET Framework source code.
        + judo xml extract [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
 
 9. Http - Getting raw data from the web, html, xml, json
+
    9.1 Get
        + judo http get [Request-URI]
 
-10. Ping - Test the reachability of a host
+10. Weather
 
-   10.1 Default Timeout [ 1000ms ]
+     10.1 Setup
+         + judo weather set <lock>[Weather Endpoint]</lock>
+         + judo weather setup <lock>[Weather Endpoint]</lock>
+     10.2 Settings
+         + judo weather settings
+
+11. Ping - Test the reachability of a host
+
+   11.1 Default Timeout [ 1000ms ]
        + judo ping [Host]
-   10.2 Specific Timeout
+   11.2 Specific Timeout
        + judo ping [Host] [Timeout]
 
-11. Help - Preview help
+12. Help - Preview help
 
-   11.1 Preview All
+   12.1 Preview All
        + judo help
        + judo ?
 
-   11.2 Preview Specific Category
+   12.2 Preview Specific Category
        + judo help [help keyword]
        + judo ? [help keyword]
 
