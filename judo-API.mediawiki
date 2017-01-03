@@ -294,11 +294,11 @@ You can go deeper of course by examine the jaNET Framework source code.
 
 10. Weather
 
-     10.1 Setup
-         + judo weather set <lock>[Weather Endpoint]</lock>
-         + judo weather setup <lock>[Weather Endpoint]</lock>
-     10.2 Settings
-         + judo weather settings
+   10.1 Setup
+       + judo weather set <lock>[Weather Endpoint]</lock>
+       + judo weather setup <lock>[Weather Endpoint]</lock>
+   10.2 Settings
+       + judo weather settings
 
 11. Ping - Test the reachability of a host
 
