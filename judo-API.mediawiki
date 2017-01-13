@@ -245,7 +245,11 @@ You can go deeper of course by examine the jaNET Framework source code.
    7.5 Settings - Preview serial port settings
        + judo serial settings
 
-   7.6 Listen/Monitor - Serial monitor
+   7.6 Status - Preview serial port status
+       + judo serial status
+       + judo serial state
+
+   7.7 Listen/Monitor - Serial monitor
        + judo serial listen [Timeout in ms (optional)]
        + judo serial monitor [Timeout in ms (optional)]
 
