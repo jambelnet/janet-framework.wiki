@@ -236,7 +236,7 @@ You can go deeper of course by examine the jaNET Framework source code.
        + judo serial close
 
    7.3 Send Command - Write data to serial port
-       + judo serial send [Command]
+       + judo serial send [Command] [Timeout in ms (optional)]
 
    7.4 Setup - Setup a serial port
        + judo serial set [Port] [Baud]
