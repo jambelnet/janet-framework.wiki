@@ -1,23 +1,23 @@
-With the API you can build your own IoT platform like Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and study index.html and jubito.core.js which provides a UI and implements functionality.
+With the API you can build your own IoT platform like Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and study index.html and jubito.core.js which provides a UI that implements functionality.
 You can go deeper of course by examine the jaNET Framework source code.
 
 1. Instruction Sets & Events
 
    1.1 Add New Instruction Set
-       + judo inset add <lock>[ID]</lock> <lock>[Action]</lock>
-       + judo inset new <lock>[ID]</lock> <lock>[Action]</lock>
-       + judo inset set <lock>[ID]</lock> <lock>[Action]</lock>
-       + judo inset setup <lock>[ID]</lock> <lock>[Action]</lock>
+       + judo inset add [ID] <lock>[Action]</lock>
+       + judo inset new [ID] <lock>[Action]</lock>
+       + judo inset set [ID] <lock>[Action]</lock>
+       + judo inset setup [ID] <lock>[Action]</lock>
        + judo inset add [ID] <lock>[Action]</lock> `[Category]` `[Header]` `[Short  Description]` `[Long Description]` `[Thumbnail Url]` `[Reference]`
        + judo inset new [ID] <lock>[Action]</lock> `[Category]` `[Header]` `[Short  Description]` `[Long Description]` `[Thumbnail Url]` `[Reference]`
        + judo inset set [ID] <lock>[Action]</lock> `[Category]` `[Header]` `[Short  Description]` `[Long Description]` `[Thumbnail Url]` `[Reference]`
        + judo inset setup  [ID] <lock>[Action]</lock> `[Category]` `[Header]` `[Short Description]` `[Long Description]` `[Thumbnail Url]` `[Reference]`
 
    1.2 Remove Instruction Set
-       + judo inset remove <lock>[ID]</lock>
-       + judo inset delete <lock>[ID]</lock>
-       + judo inset del <lock>[ID]</lock>
-       + judo inset kill <lock>[ID]</lock>
+       + judo inset remove [ID]
+       + judo inset delete [ID]
+       + judo inset del [ID]
+       + judo inset kill [ID]
 
    1.3 List Items
        + judo inset list
@@ -323,6 +323,6 @@ You can go deeper of course by examine the jaNET Framework source code.
 
 - Brackets are mandatory when place a sentence as one argument.
 
-- <lock>parser protected document</lock> Lock tags used to bypass parser.
+- <lock>parser protected action</lock> Lock tags used to bypass parsing an action.
 
-- Help Keywords: inset, event, mail, sms, schedule, socket, server, serial, cloud, ping, help
+- Help Keywords: inset, event, mail, sms, schedule, socket, server, serial, cloud, http, weather, ping, help
