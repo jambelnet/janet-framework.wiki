@@ -256,40 +256,40 @@ You can go deeper of course by examine the jaNET Framework source code.
 8. Web Services
 
    8.1 Json Setup - Setup an endpoint and node [8.2]
-       + judo json add [ID] [Endpoint] [Node]
-       + judo json new [ID] [Endpoint] [Node]
-       + judo json set [ID] [Endpoint] [Node]
-       + judo json setup [ID] [Endpoint] [Node]
+       + judo json add [ID] <lock>[Endpoint]</lock> [Node]
+       + judo json new [ID] <lock>[Endpoint]</lock> [Node]
+       + judo json set [ID] <lock>[Endpoint]</lock> [Node]
+       + judo json setup [ID] <lock>[Endpoint]</lock> [Node]
 
    8.2 Json Response - Return data of the first matching node
-       + judo json get [Endpoint] [Node]
-       + judo json response [Endpoint] [Node]
-       + judo json consume [Endpoint] [Node]
-       + judo json extract [Endpoint] [Node]
+       + judo json get <lock>[Endpoint]</lock> [Node]
+       + judo json response <lock>[Endpoint]</lock> [Node]
+       + judo json consume <lock>[Endpoint]</lock> [Node]
+       + judo json extract <lock>[Endpoint]</lock> [Node]
 
    8.3 Xml Setup [ Simple ] - Setup an endpoint and node
-       + judo xml add [ID] [Endpoint] [Node] [Attribute (optional)]
-       + judo xml new [ID] [Endpoint] [Node] [Attribute (optional)]
-       + judo xml set [ID] [Endpoint] [Node] [Attribute (optional)]
-       + judo xml setup [ID] [Endpoint] [Node] [Attribute (optional)]
+       + judo xml add [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml new [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml set [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml setup [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
 
    8.4 Xml Setup [ Namespace Prefix & Uri ]
-       + judo xml add [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml new [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml set [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml setup [ID] [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml add [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml new [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml set [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml setup [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
 
    8.5 Xml Response [ Simple ] - Return data of the first matching node
-       + judo xml get [Endpoint] [Node] [Attribute (optional)]
-       + judo xml response [Endpoint] [Node] [Attribute (optional)]
-       + judo xml consume [Endpoint] [Node] [Attribute (optional)]
-       + judo xml extract [Endpoint] [Node] [Attribute (optional)]
+       + judo xml get <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml response <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml consume <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
+       + judo xml extract <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
 
    8.6 Xml Response [ Namespace Prefix & Uri ]
-       + judo xml get [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml response [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml consume [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
-       + judo xml extract [Endpoint] [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml get <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml response <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml consume <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+       + judo xml extract <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
 
 9. Http - Getting raw data from the web, html, xml, json
 
@@ -299,8 +299,8 @@ You can go deeper of course by examine the jaNET Framework source code.
 10. Weather
 
    10.1 Setup
-       + judo weather set <lock>[Weather Endpoint]</lock>
-       + judo weather setup <lock>[Weather Endpoint]</lock>
+       + judo weather set <lock>[Endpoint]</lock>
+       + judo weather setup <lock>[Endpoint]</lock>
    10.2 Settings
        + judo weather settings
 
