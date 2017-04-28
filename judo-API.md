@@ -66,7 +66,7 @@ You can go deeper of course by examine the jaNET Framework source code.
     judo sms set [Api Id] [Username] [Password]
     judo sms settings
 ###    3.2 Send
-    judo sms send [Phone Number] [Message];
+    judo sms send [Phone Number] `[Message]`;
 
 ## 4. Scheduler
 ###    4.1 New Schedule
@@ -232,20 +232,20 @@ You can go deeper of course by examine the jaNET Framework source code.
     judo xml set [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
     judo xml setup [ID] <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
 ###    8.4 Xml Setup [ Namespace Prefix & Uri ]
-    judo xml add [ID] <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml new [ID] <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml set [ID] <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml setup [ID] <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
+    judo xml add [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml new [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml set [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml setup [ID] <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
 ###    8.5 Xml Response [ Simple ]
     judo xml get <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
     judo xml response <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
     judo xml consume <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
     judo xml extract <lock>[Endpoint]</lock> [Node] [Attribute (optional)]
 ###    8.6 Xml Response [ Namespace Prefix & Uri ]
-    judo xml get <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml response <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml consume <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)]
-    judo xml extract <lock>[Endpoint]</lock> [Ns*Uri] [Node] [Attribute (optional)];
+    judo xml get <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml response <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml consume <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
+    judo xml extract <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)];
 
 ## 9. Http
 ###    9.1 Get
