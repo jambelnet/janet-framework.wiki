@@ -2,7 +2,7 @@ With the API you can build your own IoT platform like Jubito [http://www.jubito.
 You can go deeper of course by examine the jaNET Framework source code.
 
 ## 1. Instruction Sets & Events
-    ### 1.1 Add New Instruction Set
+###     1.1 Add New Instruction Set
         + judo inset add [ID] <lock>[Action]</lock>
         + judo inset new [ID] <lock>[Action]</lock>
         + judo inset set [ID] <lock>[Action]</lock>
