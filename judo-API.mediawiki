@@ -277,4 +277,4 @@ You can go deeper of course by examine the jaNET Framework source code.
 
 (**) <lock>parser protected action</lock> Lock tags used to bypass parsing an action.
 
-(***) Help Keywords: inset, event, mail, sms, schedule, socket, server, serial, cloud, http, weather, ping, help;
+(***) Help Keywords: inset, event, mail, sms, schedule, socket, server, serial, cloud, http, weather, ping, help.
