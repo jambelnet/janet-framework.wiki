@@ -1,7 +1,7 @@
 With the API you can build your own IoT platform like Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and examine index.html and jubito.core.js which provides a UI that implements functionality.
 You can go deeper of course by examine the jaNET Framework source code.
 
-1. Instruction Sets & Events
+### ### 1. Instruction Sets & Events
     1.1 Add New Instruction Set
         + judo inset add [ID] <lock>[Action]</lock>
         + judo inset new [ID] <lock>[Action]</lock>
@@ -36,7 +36,7 @@ You can go deeper of course by examine the jaNET Framework source code.
         + judo event list
         + judo event ls;
 
-2. Mail
+### ### 2. Mail
     2.1 Smtp Settings
         + judo smtp add [Host] [Username] [Password] [Port] [Ssl]
         + judo smtp setup [Host] [Username] [Password] [Port] [Ssl]
@@ -59,7 +59,7 @@ You can go deeper of course by examine the jaNET Framework source code.
     2.5 Send
         + judo mail send [From Address] [To Address] `[Subject]` `[Message]`;
 
-3. SMS
+### ### 3. SMS
     3.1 Settings
         + judo sms add [Api Id] [Username] [Password]
         + judo sms setup [Api Id] [Username] [Password]
@@ -68,7 +68,7 @@ You can go deeper of course by examine the jaNET Framework source code.
     3.2 Send
         + judo sms send [Phone Number] [Message];
 
-4. Scheduler
+### ### 4. Scheduler
     4.1 New Schedule
         + judo schedule add [Name] [{single day: e.g.Monday} {d/m/yyyy} {daily} {workdays} {weekend}] [hh:mm] [{Instruction Set} || {Verbal Notification}]
         + judo schedule new [Name] [{single day: e.g.Monday} {d/m/yyyy} {daily} {workdays} {weekend}] [hh:mm] [{Instruction Set} || {Verbal Notification}]
@@ -174,7 +174,7 @@ You can go deeper of course by examine the jaNET Framework source code.
             + judo socket status
             + judo socket state;
 
-6. Web Server
+### ### 6. Web Server
     6.1 Start
         + judo server start
         + judo server enable
@@ -197,7 +197,7 @@ You can go deeper of course by examine the jaNET Framework source code.
         + judo server status
         + judo server state;
 
-7. Serial Port
+### ### 7. Serial Port
     7.1 Open
         + judo serial open [Port (optional)]
     7.2 Close
@@ -216,7 +216,7 @@ You can go deeper of course by examine the jaNET Framework source code.
         + judo serial listen [Timeout in ms (optional)]
         + judo serial monitor [Timeout in ms (optional)];
 
-8. Web Services
+### ### 8. Web Services
     8.1 Json Setup
         + judo json add [ID] <lock>[Endpoint]</lock> [Node]
         + judo json new [ID] <lock>[Endpoint]</lock> [Node]
@@ -248,30 +248,30 @@ You can go deeper of course by examine the jaNET Framework source code.
         + judo xml consume <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)]
         + judo xml extract <lock>[Endpoint]</lock> [Ns+Uri] [Node] [Attribute (optional)];
 
-9. Http
+### ### 9. Http
     9.1 Get
         + judo http get [Request-URI];
 
-10. Weather
+### ### 10. Weather
     10.1 Setup
         + judo weather set <lock>[Endpoint]</lock>
         + judo weather setup <lock>[Endpoint]</lock>
     10.2 Settings
         + judo weather settings;
 
-11. Ping
+### ### 11. Ping
     11.1 Default Timeout [ 1000ms ]
         + judo ping [Host]
     11.2 Specific Timeout
         + judo ping [Host] [Timeout];
 
-12. Help
-    12.1 Preview All
-        + judo help
-        + judo ?
-    12.2 Preview Specific Category
-        + judo help [help keyword]
-        + judo ? [help keyword]\r\n
+### ### 12. Help
+```    12.1 Preview All```
+        ```+ judo help```
+        ```+ judo ?```
+    ```12.2 Preview Specific Category```
+        ```+ judo help [help keyword]```
+        ```+ judo ? [help keyword]\r\n```
 
 (*) Brackets are mandatory when place a sentence as one argument.
 
