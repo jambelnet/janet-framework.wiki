@@ -74,3 +74,7 @@ Some examples: http://jubitoblog.blogspot.gr/2013/02/built-in-functions-and-api.
 %uptime% %updays% %uphours% %upminutes% %upseconds% - Returns system uptime
 
 %about% %copyright% - Returns about message
+
+%apppath% %applicationpath% - Returns application directory
+
+%publicip% %checkip% - Returns public IP address
