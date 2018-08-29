@@ -9,5 +9,6 @@ Welcome to the jaNET Framework wiki!
  - [Class Diagram](https://github.com/jambelnet/janet-framework/wiki/Class-Diagram)
 
 ![Schema](http://www.jubito.org/images/j-schema.png)
+(*) **Hub + Providers = jaNET Framework**
 
 ![Stack](http://www.jubito.org/images/jubito-stack.png)
