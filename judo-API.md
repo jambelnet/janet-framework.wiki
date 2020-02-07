@@ -1,4 +1,4 @@
-With the API you can build your own IoT platform like Jubito [http://www.jubito.org]. You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and examine index.html and jubito.core.js which provides a UI that implements functionality.
+With the API you can build your own IoT platform like [Jubito](http://www.jubito.org). You can experiment with all the sources provided in order to understand how things works. Download http://www.jubito.org/download.html and examine index.html and jubito.core.js which provides a UI that implements functionality.
 You can go deeper of course by examine the jaNET Framework source code.
 
 ## 1. Instruction Sets & Events
